@@ -1,53 +1,22 @@
 **Features Implemented:** 
 
 1. Annotations of type commenting,editing,describing  [done].
-![](C:/Users/Benagi/Pictures/Screenshots/anno1.png)
+![](anno1.png)
+2. Styles for commenting is a background color in yellow.[done]
 
-Styles for commenting is a background color in yellow.[done]
+3. Styles for editing is a background color in pink and text is striked out.[done]
 
+4. Styles for describing is a background color in blue and the text is underlined.[done]
 
-Styles for editing is a background color in pink and text is striked out.[done]
+5. The annotations are displayed in the sidebar.[done]
 
+6. Mustache library is used to generate the sidebar in the form of web html template.[done
 
-Styles for describing is a background color in blue and the text is underlined.[done]
-
-The annotations are displayed in the sidebar.[done]
-
-
-
-Mustache library is used to generate the sidebar in the form of web html template.[done
-
-
-Only annotator data is stored in the localStorage and not the complete annotation structure.[done]	
+7. Only annotator data is stored in the localStorage and not the complete annotation structure.[done]	
 	
+8. The data structure is shown below:
 
-
-The data structure is shown below:
-
-
-
-
-Image annotation can be done using annotorious.js library.[done]
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+9. Image annotation can be done using annotorious.js library.[done]
 
 
 **Features to be Added for version 1.0:**
