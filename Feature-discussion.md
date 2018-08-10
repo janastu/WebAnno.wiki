@@ -1,7 +1,7 @@
 **Features Implemented:** 
 
 1. Annotations of type commenting,editing,describing  [done].
-![](anno1.png)
+
 2. Styles for commenting is a background color in yellow.[done]
 
 3. Styles for editing is a background color in pink and text is striked out.[done]
