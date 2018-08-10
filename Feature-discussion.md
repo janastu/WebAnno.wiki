@@ -1,6 +1,7 @@
 **Features Implemented:** 
 
-Annotations of type commenting,editing,describing  [done].
+1. Annotations of type commenting,editing,describing  [done].
+![](C:/Users/Benagi/Pictures/Screenshots/anno1.png)
 
 Styles for commenting is a background color in yellow.[done]
 
